@@ -1,4 +1,4 @@
-Burned Area Validation Dataset
+#### Burned Area model and validation
 
 Built a validation pipeline for wildfire burned area detection using Sentinel-2 satellite imagery and ground truth masks.
 The Dataset
